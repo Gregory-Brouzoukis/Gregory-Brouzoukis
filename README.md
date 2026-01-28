@@ -1,16 +1,33 @@
-## Hi there 👋
+Hi there 👋
+Gregory Brouzoukis
 
-<!--
-**Gregory-Brouzoukis/Gregory-Brouzoukis** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+High school student from Greece with a strong interest in Python, software development, and real-world projects.  
+Focused on learning by building, collaborating, and improving consistently!
 
-Here are some ideas to get you started:
+🚀 Current Focus
+- Python development (games, tools, automation)
+- Project-based learning with *Snow Code Crew*
+- Building a strong and professional GitHub pkatortfolio
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+ 🧠 Technical Skills
+- Python
+- Git & GitHub
+- Basic Web Development (HTML / CSS)
+- Problem-solving & logical thinking
+
+ 🏆 Achievements
+ 🥇 1st place with *Snow Code Crew* in a specialized programming competition in all Greece (2026)
+
+ 📂 Featured Work
+- Christmas Spirit 2060 — Interactive Python game project  
+- Python Mini Projects — Clean, small projects demonstrating core concepts  
+- AI Voice Receptionist — Appointment & booking assistant concept
+
+ 🎯 Goals
+- Develop production-quality projects
+- Expand knowledge in backend & web technologies
+- Prepare for future studies and professional opportunities in tech
+
+📫 Contact
+- GitHub:  @Gregory-Brouzoukis
+- GMAIL : gregbrouzoukis@gmail.com 
