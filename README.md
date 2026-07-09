@@ -1,33 +1,89 @@
-Hi there 👋
-Gregory Brouzoukis
+# Gregory Brouzoukis
 
-High school student from Greece with a strong interest in Python, software development, and real-world projects.  
-Focused on learning by building, collaborating, and improving consistently!
+I am a student from Greece building my path in programming, web development and AI automation.
 
-🚀 Current Focus
-- Python development (games, tools, automation)
-- Project-based learning with *Snow Code Crew*
-- Building a strong and professional GitHub pkatortfolio
+My journey started with programming lessons, small Python projects and creative technical challenges. Over time, I became more interested in building real things, organizing my work on GitHub and creating a professional online presence through my personal website.
 
- 🧠 Technical Skills
-- Python
-- Git & GitHub
-- Basic Web Development (HTML / CSS)
-- Problem-solving & logical thinking
+## My journey so far
 
- 🏆 Achievements
- 🥇 1st place with *Snow Code Crew* in a specialized programming competition in all Greece (2026)
+I started learning programming through Algorithmics Greece, where I worked on coding logic, games, problem solving and project based learning.
 
- 📂 Featured Work
-- Christmas Spirit 2060 — Interactive Python game project  
-- Python Mini Projects — Clean, small projects demonstrating core concepts  
-- AI Voice Receptionist — Appointment & booking assistant concept
+One of the most important steps in my journey was winning first place in the Algorithmics Christmas Contest 2026 with a Christmas themed programming project. That project helped me understand how important it is to finish what I start, present my work clearly and improve through practice.
 
- 🎯 Goals
-- Develop production-quality projects
-- Expand knowledge in backend & web technologies
-- Prepare for future studies and professional opportunities in tech
+After that, I started focusing more seriously on web development, Python projects, GitHub organization and AI automation ideas.
 
-📫 Contact
-- GitHub:  @Gregory-Brouzoukis
-- GMAIL : gregbrouzoukis@gmail.com 
+Today, I am building my personal portfolio website and improving my GitHub profile step by step, with the goal of creating a stronger technical identity for the future.
+
+## Website
+
+https://gbrouzoukis.gr
+
+## What I am working on
+
+1. Building and improving my personal portfolio website
+2. Organizing my GitHub profile and repositories
+3. Learning Python through practical projects
+4. Improving my web development skills
+5. Exploring AI automation and digital tools
+6. Creating project documentation that shows real progress
+
+## Skills and tools
+
+1. Python
+2. Git and GitHub
+3. WordPress
+4. Elementor
+5. HTML and CSS basics
+6. Google Search Console
+7. SEO basics
+8. Project documentation
+9. Problem solving
+10. Digital project planning
+
+## Achievements
+
+1. First place in the Algorithmics Christmas Contest 2026 with a Christmas themed programming project
+2. Participation in MIT BWSI Open related learning activity
+3. Three years of programming learning through Algorithmics Greece
+4. Creation and continuous improvement of a personal portfolio website
+5. Active work on projects connected with Python, websites, applications and AI automation
+
+## Featured projects
+
+### Personal portfolio website
+
+A live portfolio website created to present my work, skills, projects and progress in technology.
+
+Website: https://gbrouzoukis.gr
+
+Repository: https://github.com/Gregory-Brouzoukis/gbrouzoukis-portfolio
+
+### Algorithmics Christmas Contest 2026
+
+A Christmas themed programming project created for the Algorithmics Christmas Contest 2026.
+
+The project won first place and helped me improve my programming logic, creativity, project organization and presentation skills.
+
+### Python mini projects
+
+Small Python projects used to practise core programming concepts, logic, functions, data structures and problem solving.
+
+### AI automation ideas
+
+Early ideas for AI powered tools, booking systems and assistants that could help real businesses and users.
+
+## Goals
+
+1. Build better and more complete programming projects
+2. Improve my skills in web development and backend technologies
+3. Learn how to create useful applications and automations
+4. Keep my GitHub profile clean and professional
+5. Prepare for future studies and work in technology
+
+## Contact
+
+GitHub: @Gregory-Brouzoukis
+
+Website: https://gbrouzoukis.gr
+
+Email: gregbrouzoukis@gmail.com
