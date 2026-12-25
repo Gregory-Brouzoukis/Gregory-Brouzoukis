@@ -1,6 +1,6 @@
 # Gregory Brouzoukis
 
-I am a student from Greece building my path in programming, web development and AI automation.
+I’m a student developer from Greece interested in software engineering, AI automation, and hardware. I build websites and Python projects and enjoy turning ideas into working prototypes.
 
 My journey started with programming lessons, small Python projects and creative technical challenges. Over time, I became more interested in building real things, organizing my work on GitHub and creating a professional online presence through my personal website.
 
@@ -13,6 +13,12 @@ One of the most important steps in my journey was winning first place in the Alg
 After that, I started focusing more seriously on web development, Python projects, GitHub organization and AI automation ideas.
 
 Today, I am building my personal portfolio website and improving my GitHub profile step by step, with the goal of creating a stronger technical identity for the future.
+
+## San Francisco and Silicon Valley
+
+In December 2026, I visited San Francisco and Silicon Valley, where I met developers and founders and got a closer look at how they build and test new ideas. I also visited the Google Visitor Experience and the Computer History Museum, which gave me a better sense of the hardware and software behind the products we use today.
+
+At ITCHATHON in San Francisco, my team and I built [Appeal Ready](https://appeal-ready.com/), a prototype to help people prepare appeals. Building and presenting the demo gave me practice in taking a team project from idea to working prototype under a deadline.
 
 ## Website
 
